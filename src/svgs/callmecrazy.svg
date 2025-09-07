@@ -1,0 +1,49 @@
+
+
+<!-- rgb(253, 193, 123) -->
+<!-- rgb(117, 81, 237) -->
+
+
+<!-- rgb(250, 190, 120) -->
+<!-- rgb(120, 80, 240) -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540">
+	<circle cx="250" cy="110" r="80" fill="none" stroke="rgb(250, 190, 120)" stroke-width="60"/>
+	<circle cx="515" cy="110" r="80" fill="none" stroke="rgb(250, 190, 120)" stroke-width="60"/>
+	<circle cx="780" cy="110" r="80" fill="none" stroke="rgb(250, 190, 120)" stroke-width="60"/>
+	<path d="
+			M 60 440 
+			A 30 25 0 0 1 450 440 
+			A 25 25 0 0 1 320 440 
+			A 30 25 0 0 1 710 440 
+			A 25 25 0 0 1 580 440 
+			A 30 25 0 0 1 970 440
+			" 
+		stroke="rgb(250, 190, 120)" 
+		stroke-width="60" 
+		fill="none"
+	/>
+	<ellipse cx="60" cy="440" rx="30" ry="15" fill="rgb(250, 190, 120)"/>
+	<ellipse cx="970" cy="440" rx="30" ry="15" fill="rgb(250, 190, 120)"/>
+
+
+
+	<circle cx="220" cy="110" r="80" fill="none" stroke="rgb(120, 80, 240)" stroke-width="60"/>
+	<circle cx="485" cy="110" r="80" fill="none" stroke="rgb(120, 80, 240)" stroke-width="60"/>
+	<circle cx="750" cy="110" r="80" fill="none" stroke="rgb(120, 80, 240)" stroke-width="60"/>
+	<path d="
+			M 30 440 
+			A 30 25 0 0 1 420 440 
+			A 25 25 0 0 1 290 440 
+			A 30 25 0 0 1 680 440 
+			A 25 25 0 0 1 550 440 
+			A 30 25 0 0 1 940 440
+			" 
+		stroke="rgb(120, 80, 240)" 
+		stroke-width="60" 
+		fill="none"
+	/>
+	<ellipse cx="30" cy="440" rx="30" ry="15" fill="rgb(120, 80, 240)"/>
+	<ellipse cx="940" cy="440" rx="30" ry="15" fill="rgb(120, 80, 240)"/>
+
+</svg>
